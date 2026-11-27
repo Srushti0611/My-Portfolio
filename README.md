@@ -15,8 +15,6 @@ I have completed Python Full Stack training and enjoy building responsive web ap
 - **Frontend:** React.js, HTML5, CSS3, JavaScript
 - **Build Tool:** Vite
 - **Styling:** CSS
-- **Backend:** Python, Django
-- **Database:** MySQL, SQL
 - **Tools:** Git, GitHub, VS Code
 - **Deployment:** Vercel
 
