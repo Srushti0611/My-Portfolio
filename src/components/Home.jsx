@@ -23,10 +23,18 @@ function Home() {
             View My Work
           </a>
 
-          <a href="#contact" className="secondary-btn">
-            Contact Me
+          <a
+            href="/resume.pdf"
+            download="resume.pdf"
+            className="secondary-btn"
+          >
+            Download Resume ↓
           </a>
         </div>
+      </div>
+
+      <div className="hero-image">
+        <img src="/profile.png" alt="Srushti Sagare" />
       </div>
     </section>
   );
