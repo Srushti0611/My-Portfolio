@@ -1,4 +1,4 @@
-# Srushti Sagare | React Developer Portfolio
+# Srushti Sagare Portfolio
 
 Welcome to my personal developer portfolio! This project showcases my technical skills, projects, education and experience as an aspiring Software Developer.
 
